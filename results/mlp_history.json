@@ -1,0 +1,75 @@
+[
+  {
+    "trial": 0,
+    "cfg": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 0.00017801863333431037,
+      "learning_rate_init": 0.004124682079282045
+    },
+    "val_auc": 0.9337571022510434,
+    "fit_seconds": 8.431809186935425
+  },
+  {
+    "trial": 1,
+    "cfg": {
+      "hidden_layer_sizes": [
+        128
+      ],
+      "alpha": 6.633913851957822e-05,
+      "learning_rate_init": 0.004281136376999186
+    },
+    "val_auc": 0.9408869401450392,
+    "fit_seconds": 3.4790260791778564
+  },
+  {
+    "trial": 2,
+    "cfg": {
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.00020380149396499083,
+      "learning_rate_init": 0.004760630044103966
+    },
+    "val_auc": 0.9314768800384168,
+    "fit_seconds": 2.2722952365875244
+  },
+  {
+    "trial": 3,
+    "cfg": {
+      "hidden_layer_sizes": [
+        64
+      ],
+      "alpha": 3.94452107041593e-05,
+      "learning_rate_init": 0.0004030094549964159
+    },
+    "val_auc": 0.9547928936272848,
+    "fit_seconds": 4.523951768875122
+  },
+  {
+    "trial": 4,
+    "cfg": {
+      "hidden_layer_sizes": [
+        64
+      ],
+      "alpha": 4.321200921630345e-05,
+      "learning_rate_init": 0.006945420118109472
+    },
+    "val_auc": 0.9420048073085745,
+    "fit_seconds": 2.141685962677002
+  },
+  {
+    "trial": 5,
+    "cfg": {
+      "hidden_layer_sizes": [
+        128
+      ],
+      "alpha": 0.00046917791087245557,
+      "learning_rate_init": 0.004913666305014192
+    },
+    "val_auc": 0.9432513404156302,
+    "fit_seconds": 3.308485984802246
+  }
+]
